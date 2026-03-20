@@ -1,0 +1,4 @@
+# Never commit real WireGuard keys or client configs
+*.key
+*.conf
+!configs/wg0.conf.template
