@@ -2,3 +2,18 @@
 *.key
 *.conf
 !configs/wg0.conf.template
+
+# Pre-shared keys and secrets
+*.psk
+*.secret
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
