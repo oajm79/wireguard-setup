@@ -110,6 +110,10 @@ If fail2ban is installed, `setup.sh` adds the VPN subnet to `ignoreip` in `/etc/
 
 ---
 
+## Related Write-up
+
+- [WireGuard VPN on Raspberry Pi — Setup, UFW & DDNS Guide](https://oajm.tech/blog/wireguard-vpn.html) — full walkthrough on [oajm.tech](https://oajm.tech/).
+
 ## License
 
 MIT
